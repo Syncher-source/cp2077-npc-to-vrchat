@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Living on the Edge (mq027)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Living on the Edge <span class="dim">mq027</span></h1>
+<p class="dim">3 characters, 4 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq027_ent_director">ent director</a><a href="#mq027_ent_driver">ent driver</a><a href="#mq027_ent_recorder">ent recorder</a></p>
+<h2 id="mq027_ent_director">ent director <small>mq027_ent_director &middot; 1 face</small></h2>
+<div class="c"><img src="../img/c6d095ba9b.jpg" width="200" height="200" loading="lazy" alt="c6d095ba9b"><button data-id="base\characters\appearances\citizen\citizen__corporat_wa.app / corporat_wa_03" title="base\characters\appearances\citizen\citizen__corporat_wa.app / corporat_wa_03">corporat_wa_03<small>citizen__corporat_wa</small></button><noscript><code>base\characters\appearances\citizen\citizen__corporat_wa.app / corporat_wa_03</code></noscript></div>
+<h2 id="mq027_ent_driver">ent driver <small>mq027_ent_driver &middot; 1 face</small></h2>
+<div class="c"><img src="../img/0486084881.jpg" width="200" height="200" loading="lazy" alt="0486084881"><button data-id="base\characters\appearances\quest_temp\man_average.app / mq027_driver" title="base\characters\appearances\quest_temp\man_average.app / mq027_driver">mq027_driver<small>man_average</small></button><noscript><code>base\characters\appearances\quest_temp\man_average.app / mq027_driver</code></noscript></div>
+<h2 id="mq027_ent_recorder">ent recorder <small>mq027_ent_recorder &middot; 2 faces</small></h2>
+<div class="c"><img src="../img/b3bd5ecdeb.jpg" width="200" height="200" loading="lazy" alt="b3bd5ecdeb"><button data-id="base\characters\appearances\citizen\citizen__youngster_ma.app / slacker_ma_01" title="base\characters\appearances\citizen\citizen__youngster_ma.app / slacker_ma_01">slacker_ma_01<small>citizen__youngster_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__youngster_ma.app / slacker_ma_01</code></noscript></div>
+<div class="c"><img src="../img/bbe7de5d94.jpg" width="200" height="200" loading="lazy" alt="bbe7de5d94"><button data-id="base\characters\appearances\quest_temp\man_average.app / mq027_recorder" title="base\characters\appearances\quest_temp\man_average.app / mq027_recorder">mq027_recorder<small>man_average</small></button><noscript><code>base\characters\appearances\quest_temp\man_average.app / mq027_recorder</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

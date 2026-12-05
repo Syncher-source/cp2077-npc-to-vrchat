@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>(no journal title) (mq009)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>(no journal title) <span class="dim">mq009</span></h1>
+<p class="dim">3 characters, 3 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq009_homeless_1">homeless 1</a><a href="#mq009_homeless_2">homeless 2</a><a href="#mq009_loser">loser</a></p>
+<h2 id="mq009_homeless_1">homeless 1 <small>mq009_homeless_1 &middot; 1 face</small></h2>
+<div class="c"><img src="../img/f4d8254afb.jpg" width="200" height="200" loading="lazy" alt="f4d8254afb"><button data-id="base\characters\appearances\quest_temp\man_average.app / mq009_homeless_1" title="base\characters\appearances\quest_temp\man_average.app / mq009_homeless_1">mq009_homeless_1<small>man_average</small></button><noscript><code>base\characters\appearances\quest_temp\man_average.app / mq009_homeless_1</code></noscript></div>
+<h2 id="mq009_homeless_2">homeless 2 <small>mq009_homeless_2 &middot; 1 face</small></h2>
+<div class="c"><img src="../img/ca02a40e54.jpg" width="200" height="200" loading="lazy" alt="ca02a40e54"><button data-id="base\characters\appearances\quest_temp\man_average.app / mq009_homeless_2" title="base\characters\appearances\quest_temp\man_average.app / mq009_homeless_2">mq009_homeless_2<small>man_average</small></button><noscript><code>base\characters\appearances\quest_temp\man_average.app / mq009_homeless_2</code></noscript></div>
+<h2 id="mq009_loser">loser <small>mq009_loser &middot; 1 face</small></h2>
+<div class="c"><img src="../img/eefaa9a1cb.jpg" width="200" height="200" loading="lazy" alt="eefaa9a1cb"><button data-id="base\characters\appearances\quest_temp\man_average.app / mq009_loser" title="base\characters\appearances\quest_temp\man_average.app / mq009_loser">mq009_loser<small>man_average</small></button><noscript><code>base\characters\appearances\quest_temp\man_average.app / mq009_loser</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Highwayman (mq029)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>The Highwayman <span class="dim">mq029</span></h1>
+<p class="dim">2 characters, 2 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq029_james">james</a><a href="#mq029_josie_body">josie body</a></p>
+<h2 id="mq029_james">james <small>mq029_james &middot; 1 face</small></h2>
+<div class="c"><img src="../img/cc9cb49be0.jpg" width="200" height="200" loading="lazy" alt="cc9cb49be0"><button data-id="base\characters\appearances\gang\gang__tyger_ma.app / _mq029__james_ito" title="base\characters\appearances\gang\gang__tyger_ma.app / _mq029__james_ito">_mq029__james_ito<small>gang__tyger_ma</small></button><noscript><code>base\characters\appearances\gang\gang__tyger_ma.app / _mq029__james_ito</code></noscript></div>
+<h2 id="mq029_josie_body">josie body <small>mq029_josie_body &middot; 1 face</small></h2>
+<div class="c"><img src="../img/83edc949bb.jpg" width="200" height="200" loading="lazy" alt="83edc949bb"><button data-id="base\characters\appearances\corpse\generated\wa_mq029_josie.app / corpse" title="base\characters\appearances\corpse\generated\wa_mq029_josie.app / corpse">corpse<small>wa_mq029_josie</small></button><noscript><code>base\characters\appearances\corpse\generated\wa_mq029_josie.app / corpse</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

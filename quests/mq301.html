@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Balls to the Wall (mq301)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Balls to the Wall <span class="dim">mq301</span></h1>
+<p class="dim">1 character, 1 face. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#kurt_mirror">kurt mirror</a></p>
+<h2 id="kurt_mirror">kurt mirror <small>kurt_mirror &middot; 1 face</small></h2>
+<div class="c"><img src="../img/b251d78648.jpg" width="200" height="200" loading="lazy" alt="b251d78648"><button data-id="ep1\characters\appearances\main_npc\kurt.app / default" title="ep1\characters\appearances\main_npc\kurt.app / default">default<small>kurt</small></button><button data-id="ep1\characters\appearances\main_npc\kurt.app / harness_off" title="ep1\characters\appearances\main_npc\kurt.app / harness_off">harness_off<small>kurt</small></button><button data-id="ep1\characters\appearances\main_npc\kurt.app / pistol_off" title="ep1\characters\appearances\main_npc\kurt.app / pistol_off">pistol_off<small>kurt</small></button><button data-id="ep1\characters\appearances\main_npc\kurt.app / pistol_knfe_off" title="ep1\characters\appearances\main_npc\kurt.app / pistol_knfe_off">pistol_knfe_off<small>kurt</small></button><button data-id="ep1\characters\appearances\main_npc\kurt.app / pistol_knfe_off_pistol_on" title="ep1\characters\appearances\main_npc\kurt.app / pistol_knfe_off_pistol_on">pistol_knfe_off_pistol_on<small>kurt</small></button><button data-id="ep1\characters\appearances\main_npc\kurt.app / funeral" title="ep1\characters\appearances\main_npc\kurt.app / funeral">funeral<small>kurt</small></button><noscript><code>ep1\characters\appearances\main_npc\kurt.app / default</code><code>ep1\characters\appearances\main_npc\kurt.app / harness_off</code><code>ep1\characters\appearances\main_npc\kurt.app / pistol_off</code><code>ep1\characters\appearances\main_npc\kurt.app / pistol_knfe_off</code><code>ep1\characters\appearances\main_npc\kurt.app / pistol_knfe_off_pistol_on</code><code>ep1\characters\appearances\main_npc\kurt.app / funeral</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

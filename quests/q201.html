@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Where is My Mind? (q201)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Where is My Mind? <span class="dim">q201</span></h1>
+<p class="dim">4 characters, 4 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#q201_assistant_male">assistant male</a><a href="#q201_doctor_scientist">doctor scientist</a><a href="#q201_security_guard">security guard</a><a href="#q201_space_scientist">space scientist</a></p>
+<h2 id="q201_assistant_male">assistant male <small>q201_assistant_male &middot; 1 face</small></h2>
+<div class="c"><img src="../img/c40d1fb82a.jpg" width="200" height="200" loading="lazy" alt="c40d1fb82a"><button data-id="base\characters\appearances\citizen\citizen__arasaka_corpo_ma.app / _q201__scientist_assistent" title="base\characters\appearances\citizen\citizen__arasaka_corpo_ma.app / _q201__scientist_assistent">_q201__scientist_assistent<small>citizen__arasaka_corpo_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__arasaka_corpo_ma.app / _q201__scientist_assistent</code></noscript></div>
+<h2 id="q201_doctor_scientist">doctor scientist <small>q201_doctor_scientist &middot; 1 face</small></h2>
+<div class="c"><img src="../img/e8b2ac19f4.jpg" width="200" height="200" loading="lazy" alt="e8b2ac19f4"><button data-id="base\characters\appearances\citizen\citizen__arasaka_corpo_wa.app / _q201__space_scientist" title="base\characters\appearances\citizen\citizen__arasaka_corpo_wa.app / _q201__space_scientist">_q201__space_scientist<small>citizen__arasaka_corpo_wa</small></button><noscript><code>base\characters\appearances\citizen\citizen__arasaka_corpo_wa.app / _q201__space_scientist</code></noscript></div>
+<h2 id="q201_security_guard">security guard <small>q201_security_guard &middot; 1 face</small></h2>
+<div class="c"><img src="../img/722fe56972.jpg" width="200" height="200" loading="lazy" alt="722fe56972"><button data-id="base\characters\appearances\corpo\corpo__arasaka_ma.app / _q201__space_guard_02" title="base\characters\appearances\corpo\corpo__arasaka_ma.app / _q201__space_guard_02">_q201__space_guard_02<small>corpo__arasaka_ma</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_ma.app / _q201__space_guard_02</code></noscript></div>
+<h2 id="q201_space_scientist">space scientist <small>q201_space_scientist &middot; 1 face</small></h2>
+<div class="c"><img src="../img/36f326206e.jpg" width="200" height="200" loading="lazy" alt="36f326206e"><button data-id="base\characters\appearances\citizen\citizen__arasaka_corpo_wa.app / _q201__scientist_assistent" title="base\characters\appearances\citizen\citizen__arasaka_corpo_wa.app / _q201__scientist_assistent">_q201__scientist_assistent<small>citizen__arasaka_corpo_wa</small></button><noscript><code>base\characters\appearances\citizen\citizen__arasaka_corpo_wa.app / _q201__scientist_assistent</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

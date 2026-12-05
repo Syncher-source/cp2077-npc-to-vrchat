@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ezekiel Saw the Wheel (mq022)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Ezekiel Saw the Wheel <span class="dim">mq022</span></h1>
+<p class="dim">4 characters, 4 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq022_ganger_01">ganger 01</a><a href="#mq022_ganger_02">ganger 02</a><a href="#mq022_ganger_03">ganger 03</a><a href="#mq022_owner">owner</a></p>
+<h2 id="mq022_ganger_01">ganger 01 <small>mq022_ganger_01 &middot; 1 face</small></h2>
+<div class="c"><img src="../img/28fe2dfed9.jpg" width="200" height="200" loading="lazy" alt="28fe2dfed9"><button data-id="base\characters\appearances\gang\gang__scavenger_ma.app / _mq022__dinner_robber" title="base\characters\appearances\gang\gang__scavenger_ma.app / _mq022__dinner_robber">_mq022__dinner_robber<small>gang__scavenger_ma</small></button><noscript><code>base\characters\appearances\gang\gang__scavenger_ma.app / _mq022__dinner_robber</code></noscript></div>
+<h2 id="mq022_ganger_02">ganger 02 <small>mq022_ganger_02 &middot; 1 face</small></h2>
+<div class="c"><img src="../img/a8c543161d.jpg" width="200" height="200" loading="lazy" alt="a8c543161d"><button data-id="base\characters\appearances\gang\gang__generic_mb.app / _q000__marcus" title="base\characters\appearances\gang\gang__generic_mb.app / _q000__marcus">_q000__marcus<small>gang__generic_mb</small></button><noscript><code>base\characters\appearances\gang\gang__generic_mb.app / _q000__marcus</code></noscript></div>
+<h2 id="mq022_ganger_03">ganger 03 <small>mq022_ganger_03 &middot; 1 face</small></h2>
+<div class="c"><img src="../img/7f749f43f3.jpg" width="200" height="200" loading="lazy" alt="7f749f43f3"><button data-id="base\characters\appearances\citizen\citizen__aldecaldos_ma.app / farmer_06" title="base\characters\appearances\citizen\citizen__aldecaldos_ma.app / farmer_06">farmer_06<small>citizen__aldecaldos_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__aldecaldos_ma.app / farmer_06</code></noscript></div>
+<h2 id="mq022_owner">owner <small>mq022_owner &middot; 1 face</small></h2>
+<div class="c"><img src="../img/722fe56972.jpg" width="200" height="200" loading="lazy" alt="722fe56972"><button data-id="base\characters\appearances\service\service__dining_ma.app / _mq022__dinner_owner" title="base\characters\appearances\service\service__dining_ma.app / _mq022__dinner_owner">_mq022__dinner_owner<small>service__dining_ma</small></button><noscript><code>base\characters\appearances\service\service__dining_ma.app / _mq022__dinner_owner</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

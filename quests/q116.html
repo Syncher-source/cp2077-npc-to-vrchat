@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Changes (q116)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Changes <span class="dim">q116</span></h1>
+<p class="dim">1 character, 8 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#q116_arasaka_netrunner">arasaka netrunner</a></p>
+<h2 id="q116_arasaka_netrunner">arasaka netrunner <small>q116_arasaka_netrunner &middot; 8 faces</small></h2>
+<div class="c"><img src="../img/d1a3f89640.jpg" width="200" height="200" loading="lazy" alt="d1a3f89640"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_01" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_01">netrunner__lvl2_01<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_01</code></noscript></div>
+<div class="c"><img src="../img/66a75d5b56.jpg" width="200" height="200" loading="lazy" alt="66a75d5b56"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_02" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_02">netrunner__lvl2_02<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_02</code></noscript></div>
+<div class="c"><img src="../img/775760f028.jpg" width="200" height="200" loading="lazy" alt="775760f028"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_03" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_03">netrunner__lvl2_03<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_03</code></noscript></div>
+<div class="c"><img src="../img/b8ca5fc39f.jpg" width="200" height="200" loading="lazy" alt="b8ca5fc39f"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_04" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_04">netrunner__lvl2_04<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_04</code></noscript></div>
+<div class="c"><img src="../img/6de4426ce1.jpg" width="200" height="200" loading="lazy" alt="6de4426ce1"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_01_burned" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_01_burned">netrunner__lvl2_01_burned<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_01_burned</code></noscript></div>
+<div class="c"><img src="../img/d39bad8c1a.jpg" width="200" height="200" loading="lazy" alt="d39bad8c1a"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_02_burned" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_02_burned">netrunner__lvl2_02_burned<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_02_burned</code></noscript></div>
+<div class="c"><img src="../img/11e0c7f464.jpg" width="200" height="200" loading="lazy" alt="11e0c7f464"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_03_burned" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_03_burned">netrunner__lvl2_03_burned<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_03_burned</code></noscript></div>
+<div class="c"><img src="../img/fcea6c1524.jpg" width="200" height="200" loading="lazy" alt="fcea6c1524"><button data-id="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_04_burned" title="base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_04_burned">netrunner__lvl2_04_burned<small>corpo__arasaka_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__arasaka_wa.app / netrunner__lvl2_04_burned</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

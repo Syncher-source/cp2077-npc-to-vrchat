@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Happy Together (mq010)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Happy Together <span class="dim">mq010</span></h1>
+<p class="dim">3 characters, 4 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq010_barry">barry</a><a href="#mq010_policeman">policeman</a><a href="#mq010_policewoman">policewoman</a></p>
+<h2 id="mq010_barry">barry <small>mq010_barry &middot; 2 faces</small></h2>
+<div class="c"><img src="../img/f9a5da4bb7.jpg" width="200" height="200" loading="lazy" alt="f9a5da4bb7"><button data-id="base\characters\appearances\citizen\citizen__lowlife_mb.app / king_of_the_stoop_mb_06_no_glasses" title="base\characters\appearances\citizen\citizen__lowlife_mb.app / king_of_the_stoop_mb_06_no_glasses">king_of_the_stoop_mb_06_no_glasses<small>citizen__lowlife_mb</small></button><noscript><code>base\characters\appearances\citizen\citizen__lowlife_mb.app / king_of_the_stoop_mb_06_no_glasses</code></noscript></div>
+<div class="c"><img src="../img/f6ded04d4b.jpg" width="200" height="200" loading="lazy" alt="f6ded04d4b"><button data-id="base\characters\appearances\citizen\citizen__lowlife_mb.app / _mq010__barry" title="base\characters\appearances\citizen\citizen__lowlife_mb.app / _mq010__barry">_mq010__barry<small>citizen__lowlife_mb</small></button><noscript><code>base\characters\appearances\citizen\citizen__lowlife_mb.app / _mq010__barry</code></noscript></div>
+<h2 id="mq010_policeman">policeman <small>mq010_policeman &middot; 1 face</small></h2>
+<div class="c"><img src="../img/bb647fa317.jpg" width="200" height="200" loading="lazy" alt="bb647fa317"><button data-id="base\characters\appearances\corpo\corpo__ncpd_mb.app / _mq010__mendez" title="base\characters\appearances\corpo\corpo__ncpd_mb.app / _mq010__mendez">_mq010__mendez<small>corpo__ncpd_mb</small></button><noscript><code>base\characters\appearances\corpo\corpo__ncpd_mb.app / _mq010__mendez</code></noscript></div>
+<h2 id="mq010_policewoman">policewoman <small>mq010_policewoman &middot; 1 face</small></h2>
+<div class="c"><img src="../img/effb1f5e5c.jpg" width="200" height="200" loading="lazy" alt="effb1f5e5c"><button data-id="base\characters\appearances\corpo\corpo__ncpd_wa.app / _mq010__petrova" title="base\characters\appearances\corpo\corpo__ncpd_wa.app / _mq010__petrova">_mq010__petrova<small>corpo__ncpd_wa</small></button><noscript><code>base\characters\appearances\corpo\corpo__ncpd_wa.app / _mq010__petrova</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

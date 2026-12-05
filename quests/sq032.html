@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tapeworm (sq032)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Tapeworm <span class="dim">sq032</span></h1>
+<p class="dim">1 character, 4 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#sq032_passerby_ma">passerby ma</a></p>
+<h2 id="sq032_passerby_ma">passerby ma <small>sq032_passerby_ma &middot; 4 faces</small></h2>
+<div class="c"><img src="../img/36e30314cf.jpg" width="200" height="200" loading="lazy" alt="36e30314cf"><button data-id="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_03" title="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_03">king_of_the_stoop_ma_03<small>citizen__lowlife_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_03</code></noscript></div>
+<div class="c"><img src="../img/88681d92c5.jpg" width="200" height="200" loading="lazy" alt="88681d92c5"><button data-id="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_05" title="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_05">king_of_the_stoop_ma_05<small>citizen__lowlife_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_05</code></noscript></div>
+<div class="c"><img src="../img/01bff463b0.jpg" width="200" height="200" loading="lazy" alt="01bff463b0"><button data-id="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_013" title="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_013">king_of_the_stoop_ma_013<small>citizen__lowlife_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_013</code></noscript></div>
+<div class="c"><img src="../img/57e2e8dd34.jpg" width="200" height="200" loading="lazy" alt="57e2e8dd34"><button data-id="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_014" title="base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_014">king_of_the_stoop_ma_014<small>citizen__lowlife_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__lowlife_ma.app / king_of_the_stoop_ma_014</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

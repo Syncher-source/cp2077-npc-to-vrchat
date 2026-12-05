@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>No Easy Way Out (mq306)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>No Easy Way Out <span class="dim">mq306</span></h1>
+<p class="dim">3 characters, 3 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq306_aaron">aaron</a><a href="#mq306_angie">angie</a><a href="#mq306_damir">damir</a></p>
+<h2 id="mq306_aaron">aaron <small>mq306_aaron &middot; 1 face</small></h2>
+<div class="c"><img src="../img/4c66e0db2c.jpg" width="200" height="200" loading="lazy" alt="4c66e0db2c"><button data-id="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_default" title="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_default">_mq306__aaron_default<small>man_big</small></button><button data-id="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_shirt" title="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_shirt">_mq306__aaron_shirt<small>man_big</small></button><button data-id="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_bandage" title="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_bandage">_mq306__aaron_bandage<small>man_big</small></button><button data-id="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_casual" title="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_casual">_mq306__aaron_casual<small>man_big</small></button><button data-id="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_casual_bandage" title="ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_casual_bandage">_mq306__aaron_casual_bandage<small>man_big</small></button><noscript><code>ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_default</code><code>ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_shirt</code><code>ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_bandage</code><code>ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_casual</code><code>ep1\characters\appearances\quest_temp\man_big.app / _mq306__aaron_casual_bandage</code></noscript></div>
+<h2 id="mq306_angie">angie <small>mq306_angie &middot; 1 face</small></h2>
+<div class="c"><img src="../img/c637823db1.jpg" width="200" height="200" loading="lazy" alt="c637823db1"><button data-id="ep1\characters\appearances\quest_temp\woman_average.app / _mq306__angie_default" title="ep1\characters\appearances\quest_temp\woman_average.app / _mq306__angie_default">_mq306__angie_default<small>woman_average</small></button><button data-id="ep1\characters\appearances\quest_temp\woman_average.app / _mq306__angie_default_censored" title="ep1\characters\appearances\quest_temp\woman_average.app / _mq306__angie_default_censored">_mq306__angie_default_censored<small>woman_average</small></button><noscript><code>ep1\characters\appearances\quest_temp\woman_average.app / _mq306__angie_default</code><code>ep1\characters\appearances\quest_temp\woman_average.app / _mq306__angie_default_censored</code></noscript></div>
+<h2 id="mq306_damir">damir <small>mq306_damir &middot; 1 face</small></h2>
+<div class="c"><img src="../img/617eb4c491.jpg" width="200" height="200" loading="lazy" alt="617eb4c491"><button data-id="ep1\characters\appearances\quest_temp\man_average.app / _mq306__damir_default" title="ep1\characters\appearances\quest_temp\man_average.app / _mq306__damir_default">_mq306__damir_default<small>man_average</small></button><noscript><code>ep1\characters\appearances\quest_temp\man_average.app / _mq306__damir_default</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

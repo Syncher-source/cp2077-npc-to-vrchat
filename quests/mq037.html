@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coin Operated Boy / I Can See Clearly Now / Spray Paint (mq037)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Coin Operated Boy / I Can See Clearly Now / Spray Paint <span class="dim">mq037</span></h1>
+<p class="dim">4 characters, 4 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq037_clerk">clerk</a><a href="#mq037_girlfriend">girlfriend</a><a href="#mq037_hooligan">hooligan</a><a href="#mq037_technician">technician</a></p>
+<h2 id="mq037_clerk">clerk <small>mq037_clerk &middot; 1 face</small></h2>
+<div class="c"><img src="../img/9ea936ced3.jpg" width="200" height="200" loading="lazy" alt="9ea936ced3"><button data-id="base\characters\appearances\service\service__vendor_ma.app / vendor_ma_04" title="base\characters\appearances\service\service__vendor_ma.app / vendor_ma_04">vendor_ma_04<small>service__vendor_ma</small></button><noscript><code>base\characters\appearances\service\service__vendor_ma.app / vendor_ma_04</code></noscript></div>
+<h2 id="mq037_girlfriend">girlfriend <small>mq037_girlfriend &middot; 1 face</small></h2>
+<div class="c"><img src="../img/d57a3fc3a5.jpg" width="200" height="200" loading="lazy" alt="d57a3fc3a5"><button data-id="base\characters\appearances\citizen\citizen__youngster_wa.app / _mq037__theo" title="base\characters\appearances\citizen\citizen__youngster_wa.app / _mq037__theo">_mq037__theo<small>citizen__youngster_wa</small></button><noscript><code>base\characters\appearances\citizen\citizen__youngster_wa.app / _mq037__theo</code></noscript></div>
+<h2 id="mq037_hooligan">hooligan <small>mq037_hooligan &middot; 1 face</small></h2>
+<div class="c"><img src="../img/e928fb9937.jpg" width="200" height="200" loading="lazy" alt="e928fb9937"><button data-id="base\characters\appearances\citizen\citizen__homeless_ma.app / homeless_ma_09" title="base\characters\appearances\citizen\citizen__homeless_ma.app / homeless_ma_09">homeless_ma_09<small>citizen__homeless_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__homeless_ma.app / homeless_ma_09</code></noscript></div>
+<h2 id="mq037_technician">technician <small>mq037_technician &middot; 1 face</small></h2>
+<div class="c"><img src="../img/529c92fe2d.jpg" width="200" height="200" loading="lazy" alt="529c92fe2d"><button data-id="base\characters\appearances\service\service__municipal_ma.app / municipal_ma_01" title="base\characters\appearances\service\service__municipal_ma.app / municipal_ma_01">municipal_ma_01<small>service__municipal_ma</small></button><noscript><code>base\characters\appearances\service\service__municipal_ma.app / municipal_ma_01</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

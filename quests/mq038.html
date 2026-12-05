@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Big in Japan (mq038)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Big in Japan <span class="dim">mq038</span></h1>
+<p class="dim">1 character, 1 face. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq038_surgeon">surgeon</a></p>
+<h2 id="mq038_surgeon">surgeon <small>mq038_surgeon &middot; 1 face</small></h2>
+<div class="c"><img src="../img/44ae9888b4.jpg" width="200" height="200" loading="lazy" alt="44ae9888b4"><button data-id="base\characters\appearances\citizen\citizen__corporat_ma.app / after_work_04" title="base\characters\appearances\citizen\citizen__corporat_ma.app / after_work_04">after_work_04<small>citizen__corporat_ma</small></button><noscript><code>base\characters\appearances\citizen\citizen__corporat_ma.app / after_work_04</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>

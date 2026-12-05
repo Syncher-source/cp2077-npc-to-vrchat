@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sacrum Profanum (mq032)</title><link rel="stylesheet" href="../style.css"></head><body>
+<p><a href="../index.html">&larr; all quests</a></p>
+<h1>Sacrum Profanum <span class="dim">mq032</span></h1>
+<p class="dim">2 characters, 3 faces. Under each picture: one button per outfit of that face. <b>Click a button to copy its NPC ID</b>, then paste it into Tools &gt; CP2077 &gt; Import NPC in Unity.</p>
+<p class="toc"><a href="#mq032_monk_brother">monk brother</a><a href="#mq032_monk_cyberware">monk cyberware</a></p>
+<h2 id="mq032_monk_brother">monk brother <small>mq032_monk_brother &middot; 2 faces</small></h2>
+<div class="c"><img src="../img/053d628cd3.jpg" width="200" height="200" loading="lazy" alt="053d628cd3"><button data-id="base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_02" title="base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_02">_mq032__bhikkhu_monk_02<small>service__religious_ma</small></button><noscript><code>base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_02</code></noscript></div>
+<div class="c"><img src="../img/74e5fe4fae.jpg" width="200" height="200" loading="lazy" alt="74e5fe4fae"><button data-id="base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_02_cyberware" title="base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_02_cyberware">_mq032__bhikkhu_monk_02_cyberware<small>service__religious_ma</small></button><noscript><code>base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_02_cyberware</code></noscript></div>
+<h2 id="mq032_monk_cyberware">monk cyberware <small>mq032_monk_cyberware &middot; 1 face</small></h2>
+<div class="c"><img src="../img/9cd523c534.jpg" width="200" height="200" loading="lazy" alt="9cd523c534"><button data-id="base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_01" title="base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_01">_mq032__bhikkhu_monk_01<small>service__religious_ma</small></button><noscript><code>base\characters\appearances\service\service__religious_ma.app / _mq032__bhikkhu_monk_01</code></noscript></div>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button[data-id]'); if (!b) return;
+  var id = b.getAttribute('data-id');
+  function done() { var t = b.firstChild.nodeValue; b.classList.add('ok'); b.firstChild.nodeValue = 'copied';
+    setTimeout(function () { b.classList.remove('ok'); b.firstChild.nodeValue = t; }, 1200); }
+  function old() { var a = document.createElement('textarea'); a.value = id; document.body.appendChild(a); a.select();
+    try { document.execCommand('copy'); done(); } catch (x) { prompt('NPC ID:', id); } document.body.removeChild(a); }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(id).then(done, old); else old();
+});
+</script>
+</body></html>
