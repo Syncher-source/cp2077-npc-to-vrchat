@@ -1,0 +1,7 @@
+# Imported NPCs and anything else made from the game: never in this repository
+Assets/CP2077/*/
+!Assets/CP2077/Editor/
+!Assets/CP2077/Shaders/
+
+# the built .unitypackage: attached to a GitHub release, not kept in the tree
+Release/
